@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero-banner.svg" alt="pr-preflight CLI hero banner showing a zero-dependency Python tool that checks AI policies and PR gates before writing code, with GO, CAUTION, and STOP exit-code verdicts" width="1200" />
+</p>
+
 # pr-preflight
 
 **Zero-dependency Python 3.11+ CLI** that checks a repository's contribution and AI policies *before* you write a PR.
@@ -5,6 +9,13 @@
 ## Why it exists
 
 Avoid blocked CI, CLA violations, AI policy rejections, and label gate issues by running a quick preflight check on any repository before opening a pull request.
+
+
+## How it works
+
+<p align="center">
+  <img src="assets/workflow-diagram.svg" alt="Diagram showing pr-preflight workflow: target a local repo or GitHub issue, scan AI policy CONTRIBUTING AGENTS CLA DCO and issue gates, then return a deterministic GO CAUTION or STOP verdict with file and line evidence" width="1200" />
+</p>
 
 ## Quickstart
 
@@ -35,6 +46,13 @@ Notes:
 
 - Passing a local path (for example `.`) is offline mode.
 - `--no-gh` only affects GitHub targets; local paths never use the network.
+
+
+## Live examples
+
+<p align="center">
+  <img src="assets/real-examples.svg" alt="Terminal examples of pr-preflight results: kysely-org/kysely returns STOP for a banned AI policy, asbplayer/asbplayer returns CAUTION for disclosure requirements, and a local repo returns GO with license and policy checks" width="1200" />
+</p>
 
 ## Output formats
 

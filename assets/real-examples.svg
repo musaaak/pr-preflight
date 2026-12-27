@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="pr-preflight verified live examples terminal">
+  <defs>
+    <clipPath id="termClip">
+      <rect x="40" y="32" width="1120" height="406" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer frame -->
+  <rect x="20" y="20" width="1160" height="430" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+
+  <!-- Terminal window -->
+  <rect x="40" y="32" width="1120" height="406" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Title bar -->
+  <g clip-path="url(#termClip)">
+    <rect x="40" y="32" width="1120" height="44" fill="#0d1117"/>
+  </g>
+  <line x1="40" y1="76" x2="1160" y2="76" stroke="#30363d" stroke-width="1"/>
+
+  <!-- macOS dots -->
+  <circle cx="64" cy="54" r="6" fill="#ff5f56"/>
+  <circle cx="84" cy="54" r="6" fill="#ffbd2e"/>
+  <circle cx="104" cy="54" r="6" fill="#27c93f"/>
+
+  <!-- Terminal title -->
+  <text x="600" y="59" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#8b949e">pr-preflight — verified live examples</text>
+
+  <!-- Block 1 -->
+  <text x="72" y="116" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="15" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> pr-preflight kysely-org/kysely</text>
+  <rect x="990" y="97" width="140" height="28" rx="14" fill="#2d1417" stroke="#f85149" stroke-width="1"/>
+  <circle cx="1008" cy="111" r="4" fill="#f85149"/>
+  <text x="1020" y="116" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#f85149">STOP · exit 2</text>
+
+  <text x="72" y="146" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#f85149">[FAIL]</text>
+  <text x="130" y="146" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#c9d1d9">ai_policy  AI_POLICY.md:21</text>
+  <text x="130" y="170" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#8b949e">External contributors are not allowed to drive agents in pull requests</text>
+
+  <!-- Divider 1 -->
+  <line x1="72" y1="190" x2="1128" y2="190" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Block 2 -->
+  <text x="72" y="224" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="15" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> pr-preflight asbplayer/asbplayer</text>
+  <rect x="972" y="205" width="158" height="28" rx="14" fill="#2a2111" stroke="#d29922" stroke-width="1"/>
+  <circle cx="990" cy="219" r="4" fill="#d29922"/>
+  <text x="1002" y="224" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#d29922">CAUTION · exit 1</text>
+
+  <text x="72" y="254" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#d29922">[WARN]</text>
+  <text x="130" y="254" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#c9d1d9">ai_policy  CONTRIBUTING.md:18</text>
+  <text x="130" y="278" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#8b949e">Assisted-by: AGENT_NAME:MODEL_VERSION</text>
+
+  <!-- Divider 2 -->
+  <line x1="72" y1="298" x2="1128" y2="298" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Block 3 -->
+  <text x="72" y="332" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="15" fill="#e6edf3"><tspan fill="#8b949e">$</tspan> pr-preflight .</text>
+  <rect x="1002" y="313" width="128" height="28" rx="14" fill="#12261a" stroke="#2ea043" stroke-width="1"/>
+  <circle cx="1020" cy="327" r="4" fill="#3fb950"/>
+  <text x="1032" y="332" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#3fb950">GO · exit 0</text>
+
+  <text x="72" y="362" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#3fb950">[PASS]</text>
+  <text x="130" y="362" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#c9d1d9">license  MIT  ·  ai_policy  unspecified  ·  cla_dco  none</text>
+  <text x="130" y="386" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="13" fill="#8b949e">Files scanned: 3  ·  0 blockers  ·  0 warnings</text>
+
+  <!-- Bottom strip -->
+  <line x1="40" y1="406" x2="1160" y2="406" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="428" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="12" fill="#8b949e">Also verified live: markuplint/markuplint#5506 → STOP (label + closed)  ·  unplugin/unplugin-icons#408 → CAUTION (PR #450)</text>
+</svg>

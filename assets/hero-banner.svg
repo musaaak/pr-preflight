@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="pr-preflight hero banner">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#58a6ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2ea043" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#58a6ff" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#8b949e" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="20" y="20" width="1160" height="320" rx="20" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="20" y="20" width="1160" height="320" rx="20" fill="url(#dots)"/>
+
+  <!-- Left glow -->
+  <ellipse cx="175" cy="180" rx="145" ry="135" fill="url(#glow)"/>
+
+  <!-- Shield icon -->
+  <path d="M175 82 L248 112 L248 188 Q248 244 175 276 Q102 244 102 188 L102 112 Z"
+        fill="#161b22" stroke="url(#shieldGrad)" stroke-width="3"/>
+  <path d="M175 100 L232 125 L232 186 Q232 230 175 256 Q118 230 118 186 L118 125 Z"
+        fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Prompt symbol inside shield -->
+  <text x="175" y="182" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="42" font-weight="700" fill="#3fb950">&gt;_</text>
+  <text x="175" y="214" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#8b949e" letter-spacing="2">PREFLIGHT</text>
+
+  <!-- Check badge -->
+  <circle cx="238" cy="242" r="20" fill="#161b22" stroke="#2ea043" stroke-width="2"/>
+  <circle cx="238" cy="242" r="15" fill="#2ea043" fill-opacity="0.18"/>
+  <path d="M230 242 L236 248 L248 234" fill="none" stroke="#3fb950" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Eyebrow pill -->
+  <rect x="310" y="68" width="280" height="34" rx="17" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="330" cy="85" r="4" fill="#3fb950"/>
+  <text x="344" y="90" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#8b949e" letter-spacing="1.2">OPEN SOURCE CLI  ·  v0.1.0</text>
+
+  <!-- Title -->
+  <text x="310" y="162" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff">pr-preflight</text>
+
+  <!-- Subtitle -->
+  <text x="310" y="204" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" fill="#c9d1d9">Check repo AI policies &amp; PR gates before writing code</text>
+
+  <!-- Status pills -->
+  <!-- GO pill -->
+  <rect x="310" y="238" width="178" height="44" rx="22" fill="#12261a" stroke="#2ea043" stroke-width="1.5"/>
+  <circle cx="334" cy="260" r="5" fill="#3fb950"/>
+  <text x="348" y="266" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#3fb950">GO · exit 0</text>
+
+  <!-- CAUTION pill -->
+  <rect x="504" y="238" width="230" height="44" rx="22" fill="#2a2111" stroke="#d29922" stroke-width="1.5"/>
+  <circle cx="528" cy="260" r="5" fill="#d29922"/>
+  <text x="542" y="266" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#d29922">CAUTION · exit 1</text>
+
+  <!-- STOP pill -->
+  <rect x="750" y="238" width="192" height="44" rx="22" fill="#2d1417" stroke="#f85149" stroke-width="1.5"/>
+  <circle cx="774" cy="260" r="5" fill="#f85149"/>
+  <text x="788" y="266" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f85149">STOP · exit 2</text>
+
+  <!-- Bottom divider and line -->
+  <line x1="310" y1="308" x2="1110" y2="308" stroke="#21262d" stroke-width="1"/>
+  <text x="600" y="332" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, monospace" font-size="14" fill="#8b949e">Zero-dependency Python 3.11+  ·  MIT License  ·  Local Offline &amp; GitHub API  ·  llms.txt</text>
+</svg>
