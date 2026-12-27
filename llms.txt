@@ -1,0 +1,31 @@
+# pr-preflight
+
+> Zero-dependency Python 3.11+ CLI that checks a repository's contribution and AI policies before you open a PR.
+
+## Commands
+
+```bash
+pr-preflight <target>           # terminal text output (default)
+pr-preflight <target> --json    # machine-readable JSON
+pr-preflight <target> --md      # Markdown checklist
+pr-preflight <target> --strict  # promote CAUTION to STOP (exit 2)
+pr-preflight <target> --no-gh   # skip gh CLI; use GitHub REST API (or GITHUB_TOKEN)
+pr-preflight --version          # show version
+```
+
+## Exit codes
+
+| Code | Meaning |
+|------|---------|
+| 0 | GO - All checks passed |
+| 1 | CAUTION - Warnings / disclosures |
+| 2 | STOP - Banned content / blocking issues |
+| 3 | Usage / network error |
+
+`--strict` promotes `CAUTION` to `STOP` (exit code `2`).
+
+## Links
+
+- [README.md](README.md) - Full documentation
+- [AGENTS.md](AGENTS.md) - Instructions for AI coding agents
+- [LICENSE](LICENSE) - MIT License
